@@ -1,0 +1,5 @@
+{
+  "name": "PdfMind - Intelligent PDF Copilot",
+  "description": "PDF analysis powered by Gemini 2.5/3.0. Expert at document Q&A, screenshot understanding, and structured data extraction from PDFs (including scans).",
+  "requestFramePermissions": []
+}

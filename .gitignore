@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment variables
+.dev.vars
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+build/
+
+# Wrangler
+.wrangler/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# Local development scripts (not for open source)
+manage_ark_files.py
+manage_ark_gui.py
+

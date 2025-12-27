@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>新应用模版</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>新应用模版</h1>
+        <p>复制该目录并修改文案，即可快速创建新的 MuleRun iframe 页面。</p>
+      </header>
+
+      <section class="session">
+        <h2>会话信息</h2>
+        <dl>
+          <div>
+            <dt>用户 ID</dt>
+            <dd id="userIdField">--</dd>
+          </div>
+          <div>
+            <dt>会话 ID</dt>
+            <dd id="sessionIdField">--</dd>
+          </div>
+          <div>
+            <dt>Agent ID</dt>
+            <dd id="agentIdField">--</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="interaction">
+        <h2>交互示例</h2>
+        <form id="promptForm">
+          <label for="promptInput">提示词</label>
+          <textarea id="promptInput" rows="4" placeholder="请输入提示词..." required></textarea>
+          <button type="submit" id="submitButton">发送</button>
+        </form>
+        <div class="log" id="logList" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <template id="logItemTemplate">
+      <article class="log-item">
+        <header>
+          <span class="badge">TYPE</span>
+          <time></time>
+        </header>
+        <p></p>
+      </article>
+    </template>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
