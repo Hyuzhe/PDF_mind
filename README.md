@@ -1,5 +1,9 @@
 # PdfMind (MuleRun PDF Assistant)
 
+[![Try it on MuleRun](https://img.shields.io/badge/Try%20it-MuleRun-blue)](https://mulerun.com/@Aichimp/pdf)
+[![Become a Creator](https://img.shields.io/badge/Become%20a-MuleRun%20Creator-orange)](https://mulerun.com/creator/invitation/D5TOZF1TTQ9MSU)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 PdfMind 是一个基于 MuleRun 平台的智能 PDF 助手应用。它允许用户上传 PDF 文档，并利用先进的 AI 模型（如 Gemini 2.5 Flash）进行文档问答、摘要生成、表格提取和截图分析。
 
 ## 核心功能
